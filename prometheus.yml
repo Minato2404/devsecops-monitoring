@@ -1,0 +1,8 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: "node"
+    static_configs:
+      # Sesuai PDF Hal 14, tapi host disesuaikan dengan Docker network
+      - targets: ["node-exporter:9100"]
